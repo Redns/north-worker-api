@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "north-worker-api",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "4f1c31aa-c4f4-4ad5-af14-499061b34061",
+			"database_name": "d1-north-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
